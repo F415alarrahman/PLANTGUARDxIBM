@@ -1,0 +1,17 @@
+[build]
+  command = "flutter build web"
+  publish = "build/web"
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+
+[[redirects]]
+  from = "/api/replicate/create"
+  to = "/.netlify/functions/replicate-create"
+  status = 200
+
+[[redirects]]
+  from = "/api/replicate/get"
+  to = "/.netlify/functions/replicate-get"
+  status = 200
